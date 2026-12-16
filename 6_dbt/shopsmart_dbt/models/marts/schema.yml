@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: mart_monthly_revenue
+    description: "Monthly revenue and order performance metrics."
+
+    columns:
+      - name: order_month
+        description: "Month of the orders."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: total_orders
+        description: "Total orders placed during the month."
+        data_tests:
+          - not_null
+
+      - name: monthly_revenue
+        description: "Revenue generated from completed orders."
+        data_tests:
+          - not_null

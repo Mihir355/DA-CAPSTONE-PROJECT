@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: int_customer_metrics
+    description: "Customer-level purchasing metrics aggregated from orders."
+
+    columns:
+      - name: customer_id
+        description: "Unique identifier for each customer."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: total_orders
+        description: "Total number of orders placed by the customer."
+        data_tests:
+          - not_null
+
+      - name: total_spend
+        description: "Total spending on completed orders."
+        data_tests:
+          - not_null

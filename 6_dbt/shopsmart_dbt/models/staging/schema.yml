@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "One row per order, cleaned and standardised."
+    columns:
+      - name: order_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: order_date
+        description: "Order date as a DATE."
+        data_tests:
+          - not_null
